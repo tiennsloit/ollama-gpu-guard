@@ -1,0 +1,7 @@
+[Unit]
+Description=Check that Ollama runs models on the GPU; restart it if it fell back to the CPU
+After=ollama.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/ollama-gpu-guard.sh
